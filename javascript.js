@@ -24,9 +24,9 @@ var viewer = pannellum.viewer('panorama',{
         "vaov":86,
         "minPitch":-25,
         "maxPitch": 25,
-        "yaw":347.0,            //  IF NEEDED CHANGE THE YAW VALUE
+        "yaw":0,            //  IF NEEDED CHANGE THE YAW VALUE
         "compass":true,
-        "northOffset":-347.0   //  IF NEEDED CHANGE THE NORTHOFFSET VALUE
+        "northOffset":0   //  IF NEEDED CHANGE THE NORTHOFFSET VALUE
       },
 
       "image-2": {
@@ -37,9 +37,9 @@ var viewer = pannellum.viewer('panorama',{
         "vaov":86,
         "minPitch":-25,
         "maxPitch": 25,
-        "yaw":347.2,         //  IF NEEDED CHANGE THE YAW VALUE
+        "yaw":0,         //  IF NEEDED CHANGE THE YAW VALUE
         "compass":true,
-        "northOffset":-347.2 //  IF NEEDED CHANGE THE NORTHOFFSET VALUE
+        "northOffset":0 //  IF NEEDED CHANGE THE NORTHOFFSET VALUE
       },
 
       "image-3":{
@@ -50,9 +50,9 @@ var viewer = pannellum.viewer('panorama',{
         "vaov":86,
         "minPitch":-25,
         "maxPitch": 25,
-        "yaw":347.4,            //  IF NEEDED CHANGE THE YAW VALUE
+        "yaw":0,            //  IF NEEDED CHANGE THE YAW VALUE
         "compass":true,
-        "northOffset":-347.4   //  IF NEEDED CHANGE THE NORTHOFFSET VALUE
+        "northOffset":0   //  IF NEEDED CHANGE THE NORTHOFFSET VALUE
     },
     "image-4":{
         "type": "equirectangular",
@@ -62,9 +62,9 @@ var viewer = pannellum.viewer('panorama',{
         "vaov":86,
         "minPitch":-25,
         "maxPitch": 25,
-        "yaw":346.0,            //  IF NEEDED CHANGE THE YAW VALUE
+        "yaw":0,            //  IF NEEDED CHANGE THE YAW VALUE
         "compass":true,
-        "northOffset":-346.0   //  IF NEEDED CHANGE THE NORTHOFFSET VALUE
+        "northOffset":0   //  IF NEEDED CHANGE THE NORTHOFFSET VALUE
     },
          
     // "image-5":{
@@ -152,10 +152,10 @@ function updateDegreeScale() {
     // Define initial yaw values for each image (adjust these as needed)
     var initialYaw = {
     //   "image-360": 0, // GIVE THE YAW VALUE AS IT IS
-      "image-1":347.0,  // GIVE THE YAW VALUE
-      "image-2":347.2,  // GIVE THE YAW VALUE
-      "image-3":347.4,// GIVE THE YAW VALUE
-      "image-4":346.0   // GIVE THE YAW VALUE
+      "image-1":0,  // GIVE THE YAW VALUE
+      "image-2":0,  // GIVE THE YAW VALUE
+      "image-3":0,// GIVE THE YAW VALUE
+      "image-4":0   // GIVE THE YAW VALUE
     //   "image-5": 0   
     };
   
